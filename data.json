@@ -441,42 +441,42 @@
     {
       "title": "Professional",
       "label": "Business & leadership",
-      "description": "Operations, business strategy, finance, human resources and organizational improvement. Currently Operations Director at The Laconia Daily Sun.",
+      "description": "Business operations, leadership, strategy, finance and organizational development.",
       "url": "https://www.linkedin.com/in/jeremyallanhart/",
       "action": "Professional background"
     },
     {
-      "title": "Technology",
-      "label": "Engineering & systems",
-      "description": "Software engineering, automation and practical AI. Exploring how technology can give people more time for meaningful work.",
+      "title": "The Workshop",
+      "label": "Engineering & innovation",
+      "description": "Software engineering, systems design, automation and exploring how technology can improve everyday life.",
       "url": "https://github.com/HartJeremy",
-      "action": "Explore GitHub"
+      "action": "Explore my projects"
     },
     {
       "title": "Stage Door",
-      "label": "Theatre & production",
-      "description": "Performing, puppetry, stage management and backstage production in the Lakes Region.",
+      "label": "Theatre & performance",
+      "description": "Life onstage and backstage, from acting and puppetry to stage management and technical production.",
       "url": "theatre.html",
       "action": "Theatre résumé"
     },
     {
-      "title": "Odd Hours Tape Club",
+      "title": "The Listening Room",
       "label": "Music & songwriting",
-      "description": "Original songwriting and AI-assisted music production across genres.",
+      "description": "Exploring songwriting, musical storytelling and AI-assisted creativity through Odd Hours Tape Club.",
       "url": "https://suno.com/@oddhourstapeclub",
       "action": "Listen on Suno"
     },
     {
-      "title": "Fitness & adventure",
-      "label": "Endurance",
-      "description": "Building toward IRONMAN 70.3 Maine in 2027.",
+      "title": "The Long Run",
+      "label": "Fitness & endurance",
+      "description": "Fitness, endurance, personal challenges and the journey toward IRONMAN 70.3 Maine in 2027.",
       "url": "https://www.strava.com/athletes/18895402",
       "action": "Follow on Strava"
     },
     {
       "title": "Field Notes",
-      "label": "Writing & learning",
-      "description": "Thoughts, books, photography and things I’m learning along the way.",
+      "label": "Writing & personal growth",
+      "description": "Thoughts, observations, books, lessons learned and the pursuit of lifelong learning.",
       "url": "#field-notes",
       "action": "Explore field notes"
     }
