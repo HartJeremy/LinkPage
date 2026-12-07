@@ -633,8 +633,8 @@ const shows = [
   {company:"Powerhouse Theatre Collaborative: Extra", show:"Christmas in July Cruise", role:"Power Chords", type:"onstage", date:"2025-07", sortDate:"2025-07-10", dates:"July 10, 2025", venue:"Mount Washington Cruises, 211 Lakeside Ave, Laconia, NH 03246", code:"xPTC"},
   {company:"Powerhouse Theatre Collaborative: Extra", show:"Christmas in July Cruise", role:"Power Chords", type:"onstage", date:"2024-07", sortDate:"2024-07-11", dates:"July 11, 2024", venue:"Mount Washington Cruises, 211 Lakeside Ave, Laconia, NH 03246", code:"xPTC"},
   {company:"Powerhouse Theatre Collaborative", show:"Shrek: The Musical", role:"Puppeteer", type:"onstage", date:"2026-08", dates:"Aug 7-9, 2026", venue:"The Colonial Theatre, 609 Main Street, Laconia, NH 03246", code:"PTC-16"},
-  {company:"Powerhouse Theatre Collaborative", show:"Peter and the Starcatcher", role:"Stage Manager", type:"crew", status:"upcoming", date:"2026-10", sortDate:"2026-10-09", dates:"Oct 9-11, 2026", venue:"The Colonial Theatre, 609 Main Street, Laconia, NH 03246", times:"Fri & Sat 7:30 PM · Sun 2:00 PM", code:"PTC-17"},
-  {company:"Powerhouse Theatre Collaborative", show:"A Christmas Carol: A Musical Ghost Story", role:"Choir", type:"onstage", status:"upcoming", date:"2026-12", sortDate:"2026-12-10", dates:"Dec 10-13, 2026", venue:"The Colonial Theatre, 609 Main Street, Laconia, NH 03246", code:"PTC-18"},
+  {company:"Powerhouse Theatre Collaborative", show:"Peter and the Starcatcher", role:"Stage Manager", type:"crew", status:"upcoming", date:"2026-10", sortDate:"2026-10-09", endDate:"2026-10-11", dates:"Oct 9-11, 2026", venue:"The Colonial Theatre, 609 Main Street, Laconia, NH 03246", times:"Fri & Sat 7:30 PM · Sun 2:00 PM", code:"PTC-17"},
+  {company:"Powerhouse Theatre Collaborative", show:"A Christmas Carol: A Musical Ghost Story", role:"Backstage crew", type:"crew", status:"upcoming", date:"2026-12", sortDate:"2026-12-10", endDate:"2026-12-13", dates:"Dec 10-13, 2026", venue:"The Colonial Theatre, 609 Main Street, Laconia, NH 03246", code:"PTC-18"},
 
   {company:"Powerhouse Theatre Collaborative: Extra", show:"An Evening of Broadway", role:"Power Chords", type:"onstage", date:"2024-08a", sortDate:"2024-08-13", dates:"Aug 13, 2024", venue:"Power Chords", times:"6:45 PM - 8:45 PM", code:"xPTC"},
   {company:"Powerhouse Theatre Collaborative: Extra", show:"Broadway Service with Power Chords", role:"Power Chords", type:"onstage", date:"2024-08b", sortDate:"2024-08-18", dates:"Aug 18, 2024", venue:"Congregational Church of Laconia, 69 Pleasant St, Laconia, NH 03246", times:"9:00 AM - 11:00 AM", code:"xPTC"},
@@ -648,6 +648,7 @@ const shows = [
   {company:"Powerhouse Theatre Collaborative: Extra", show:"Powerhouse Improv Workshop Showcase", role:"Improv performance", creditType:"improv", type:"onstage", date:"2025-05c", sortDate:"2025-05-27", dates:"May 27, 2025", venue:"Taylor Community, 435 Union Ave, Laconia, NH 03246", times:"6:30 PM - 8:30 PM", code:"xPTC"},
   {company:"Winni Players: Extra", show:"Improv Olympics", role:"Improv performance", creditType:"improv", type:"onstage", date:"2025-10a", sortDate:"2025-10-18", dates:"Oct 18, 2025", venue:"The Winnipesaukee Playhouse, 33 Footlight Circle, Meredith, NH 03253", times:"7:30 PM - 10:00 PM", code:"xWP"},
   {company:"Powerhouse Theatre Collaborative: Extra", show:"Improv Showcase", role:"Improv performance", creditType:"improv", type:"onstage", date:"2025-11b", sortDate:"2025-11-04", dates:"Nov 4, 2025", venue:"Taylor Community, 435 Union Ave, Laconia, NH 03246", times:"7:00 PM - 9:00 PM", code:"xPTC"},
+  {company:"Powerhouse Theatre Collaborative: Extra", show:"Fezziwig After Dark", role:"Mr. Fezziwig • Dancer", type:"onstage", status:"upcoming", date:"2026-12b", sortDate:"2026-12-12", endDate:"2026-12-12", dates:"Dec 12, 2026", venue:"The Colonial Theatre, Laconia, NH", code:"xPTC"},
 ];
 
 
@@ -695,7 +696,7 @@ const workshops = [
 // just add status:"upcoming"; drop that field (or delete it) once it's done.
 function isUpcomingShow(show){
   if(show.status !== 'upcoming') return false;
-  const eventDate = sortKey(show);
+  const eventDate = show.endDate || sortKey(show);
   const today = new Date();
   today.setHours(0,0,0,0);
   const compareDate = /^\d{4}-\d{2}-\d{2}$/.test(eventDate)
